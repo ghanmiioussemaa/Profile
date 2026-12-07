@@ -1,19 +1,56 @@
-<h1 align="center">Hi 👋, I'm Oussema Ghanmi</h1>
-<h3 align="center">A passionate AI Machine Learning Deep Learning Computer Vision</h3>
+<h1 align="center">AI & Machine Learning Engineering</h1>
+<p align="center"><strong>Agentic AI · Generative AI · Computer Vision · Data Science · MLOps</strong></p>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=ghanmiioussemaa&label=Profile%20views&color=0e75b6&style=flat" alt="ghanmiioussemaa" /> </p>
+## About
 
-- 📫 How to reach me **oussema.ghanmi@ensi-uma.tn**
+Final-year Computer Science Engineering student at ENSI, specializing in Data Science and Computer Vision. Interested in building reliable, end-to-end AI systems combining machine learning, deep learning, intelligent agents and scalable software engineering.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/oussema-ghanmi" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="oussema-ghanmi" height="30" width="40" /></a>
-<a href="https://fb.com/oussema ghanmi" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="oussema ghanmi" height="30" width="40" /></a>
+## Featured projects
+
+| Project | Technical focus | Status |
+|---|---|---|
+| [FinGuard AI — Financial Risk Intelligence](https://github.com/ghanmiioussemaa/FinGuard) | Transaction anomaly detection, Isolation Forest, Random Forest, conditional LangGraph routing, SHAP, FastAPI, Streamlit, PostgreSQL, Docker and drift monitoring. | Public prototype; real-data validation pending |
+| [Spatio-Temporal Traffic Analysis & CO₂ Forecasting](https://github.com/ghanmiioussemaa/comptage-et-classification-de-v-hicules-estimation-CO--main-1-) | YOLO, DeepSORT, CNN-based vehicle classification, LSTM forecasting, FastAPI and React. | Repository available |
+| [Document Intelligence & Contract Amendment Agent](https://github.com/ghanmiioussemaa/registre_avenants) | IMAP, multimodal LLMs, Groq API, business-rule validation, Flask, React and MySQL. | Repository available |
+| Research Intelligence Platform | SPECTER2 embeddings, semantic retrieval, cross-encoder reranking, Self-RAG, Qdrant and Neo4j citation graphs. | In development |
+| Representation Learning for Imbalanced Classification | SMOTE, class-weighted learning, precision-recall AUC and minority-class evaluation. | Project; repository not linked |
+| FinBERT for Multi-Label ESG Classification | Domain-adapted Transformers, financial NLP and multi-label classification. | Project; repository not linked |
+
+## Engineering experience
+
+**AI Engineering Internship — Vermeg (2026)**  
+Developed a document intelligence agent integrating email retrieval, multimodal language models and rule-based validation, together with a monitoring dashboard for contract history and execution errors.
+
+**Deep Learning Internship — Smart IT Partner (2025)**  
+Designed a spatio-temporal Transformer for 3D skeleton-based human action recognition on NTU RGB+D, including preprocessing and GPU-based experimentation.
+
+## Technical toolkit
+
+<p>
+<img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white"/>
+<img alt="TensorFlow" src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white"/>
+<img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
+<img alt="OpenCV" src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white"/>
+<img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
+<img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
+<img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p>
+| Domain | Tools and methods |
+|---|---|
+| Programming | Python, C, C++, Java, SQL, JavaScript, Linux/Bash |
+| ML & DL | PyTorch, TensorFlow, scikit-learn, CNNs, Transformers, LSTMs, XGBoost, Random Forest |
+| Computer vision | OpenCV, YOLO, object tracking, action recognition |
+| Generative AI | LLMs, RAG, semantic retrieval, LangGraph, multimodal AI |
+| Data & software engineering | FastAPI, Flask, React, MySQL, PostgreSQL, Docker, Git |
+| Research & evaluation | Imbalanced classification, anomaly detection, time-series forecasting, explainability |
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=ghanmiioussemaa&show_icons=true&locale=en&layout=compact" alt="ghanmiioussemaa" /></p>
+## Education
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=ghanmiioussemaa&show_icons=true&locale=en" alt="ghanmiioussemaa" /></p>
+Engineering Degree in Computer Science — Data Science & Computer Vision, ENSI (2024–2027).
+
+## Engineering principles
+
+Reproducible experiments · Modular architecture · Transparent evaluation · Explainable AI · Maintainable software
+
