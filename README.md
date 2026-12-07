@@ -40,11 +40,20 @@ Designed a spatio-temporal Transformer for 3D skeleton-based human action recogn
 | Domain | Tools and methods |
 |---|---|
 | Programming | Python, C, C++, Java, SQL, JavaScript, Linux/Bash |
-| ML & DL | PyTorch, TensorFlow, scikit-learn, CNNs, Transformers, LSTMs, XGBoost, Random Forest |
-| Computer vision | OpenCV, YOLO, object tracking, action recognition |
-| Generative AI | LLMs, RAG, semantic retrieval, LangGraph, multimodal AI |
-| Data & software engineering | FastAPI, Flask, React, MySQL, PostgreSQL, Docker, Git |
-| Research & evaluation | Imbalanced classification, anomaly detection, time-series forecasting, explainability |
+| AI & ML | Deep learning, Transformers, NLP, time-series forecasting, multimodal AI, anomaly detection, XGBoost, Random Forest |
+| Frameworks & computer vision | PyTorch, TensorFlow, scikit-learn, Hugging Face, OpenCV, YOLO, DeepSORT |
+| Generative AI | LLMs, RAG, prompt engineering, Groq API, embeddings, semantic search, cross-encoder reranking |
+| Software engineering | FastAPI, Flask, React, Node.js, REST APIs, Git, GitHub, Docker |
+| Databases | PostgreSQL, MySQL |
+| Applied in FinGuard prototype | LangGraph, SHAP, Isolation Forest, Streamlit, GitHub Actions, PSI drift monitoring |
+
+### Currently exploring / developing
+
+| Domain | Tools and concepts |
+|---|---|
+| Agentic AI | LangChain, multi-agent systems, MCP, tool calling, agent orchestration, agent memory, human-in-the-loop, Gemini CLI, AI skills |
+| Retrieval systems | Self-RAG, Qdrant, Neo4j |
+| Data engineering & MLOps | Kafka, Airflow, dbt, Redis, MLflow, LangSmith, RAGAS, DeepEval, CI/CD, Kubernetes, OpenShift AI, KServe, AWS, Go |
 
 ## Education
 
