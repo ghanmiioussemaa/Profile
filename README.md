@@ -12,7 +12,7 @@ Final-year Computer Science Engineering student at ENSI, specializing in Data Sc
 | [FinGuard AI — Financial Risk Intelligence](https://github.com/ghanmiioussemaa/FinGuard) | Transaction anomaly detection, Isolation Forest, Random Forest, conditional LangGraph routing, SHAP, FastAPI, Streamlit, PostgreSQL, Docker and drift monitoring. | Public prototype; real-data validation pending |
 | [Spatio-Temporal Traffic Analysis & CO₂ Forecasting](https://github.com/ghanmiioussemaa/comptage-et-classification-de-v-hicules-estimation-CO--main-1-) | YOLO, DeepSORT, CNN-based vehicle classification, LSTM forecasting, FastAPI and React. | Repository available |
 | [Document Intelligence & Contract Amendment Agent](https://github.com/ghanmiioussemaa/registre_avenants) | IMAP, multimodal LLMs, Groq API, business-rule validation, Flask, React and MySQL. | Repository available |
-| Research Intelligence Platform | SPECTER2 embeddings, semantic retrieval, cross-encoder reranking, Self-RAG, Qdrant and Neo4j citation graphs. | In development |
+| [Research Intelligence Platform](https://github.com/ghanmiioussemaa/Reasearch-Platform-) | SPECTER2 embeddings, Qdrant semantic retrieval, cross-encoder reranking, Self-RAG-inspired agent, cited answers, FastAPI and Streamlit. | Public prototype; live integration validation pending |
 | Representation Learning for Imbalanced Classification | SMOTE, class-weighted learning, precision-recall AUC and minority-class evaluation. | Project; repository not linked |
 | FinBERT for Multi-Label ESG Classification | Domain-adapted Transformers, financial NLP and multi-label classification. | Project; repository not linked |
 
